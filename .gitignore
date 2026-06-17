@@ -1,0 +1,21 @@
+# ============================================================
+#  Publica APENAS o app e a documentação.
+#  Tudo o mais fica de fora: dados reais da igreja (.json, .dbf, .mem),
+#  backups (.sctbak/.bak) e originais Clipper — contêm dados pessoais
+#  (nomes de contribuintes). LGPD: não suba isso para o GitHub.
+# ============================================================
+
+# 1) ignora tudo por padrão
+*
+
+# 2) exceto o app e a documentação:
+!.gitignore
+!LICENSE
+!README.md
+!sct_index.html
+!sct.html
+
+# (deliberadamente ignorados, mesmo que apareçam na pasta)
+#   sct-dados.json, sct1.json, sct2.json, sct3.json, sctNNNN.json
+#   sctconf.json, sctconf*.mem, *.dbf, *.ntx, *.exe, *.pif
+#   *.sctbak, *.bak, sct-migracao.json
